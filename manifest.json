@@ -1,0 +1,17 @@
+{
+ "name": "SaintChamondInTheAir",
+ "short_name": "SaintChamondInTheAir",
+ "description": "Les sorties de Saint-Chamond et des environs",
+ "lang": "fr",
+ "start_url": "./?source=app",
+ "scope": "./",
+ "id": "./",
+ "display": "standalone",
+ "background_color": "#17337a",
+ "theme_color": "#17337a",
+ "icons": [
+  {"src": "icon-192.png","sizes": "192x192","type": "image/png"},
+  {"src": "icon-512.png","sizes": "512x512","type": "image/png"},
+  {"src": "icon-maskable-512.png","sizes": "512x512","type": "image/png","purpose": "maskable"}
+ ]
+}
